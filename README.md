@@ -60,10 +60,6 @@ Large_Scale_Seating_Analyzer/
 |-- data/
 |   |-- students.txt
 |   |-- seating_data.txt
-|-- screenshots/
-|-- documentation/
-    |-- project_report.txt
-    |-- viva_questions.txt
 ```
 
 ## Compilation & Execution (Windows / GCC)
