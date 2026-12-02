@@ -66,8 +66,6 @@ Large_Scale_Seating_Analyzer/
     |-- viva_questions.txt
 ```
 
-*(Note: No `.h` header files are used, per project specification.)*
-
 ## Compilation & Execution (Windows / GCC)
 
 ### Compile
